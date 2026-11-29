@@ -105,7 +105,7 @@ The faulty version of a test site should miss or weaken headers in ways the chec
 - nginx: `https://nginx.org/en/docs/http/ngx_http_headers_module.html`, `https://nginx.org/en/docs/http/ngx_http_ssl_module.html`, `https://nginx.org/en/docs/http/ngx_http_core_module.html`
 - Apache httpd 2.4: `https://httpd.apache.org/docs/2.4/mod/mod_headers.html`, `https://httpd.apache.org/docs/2.4/mod/mod_ssl.html`, `https://httpd.apache.org/docs/2.4/mod/core.html`
 - Caddy: `https://caddyserver.com/docs/caddyfile/directives/header`, `https://caddyserver.com/docs/caddyfile/directives/tls`, `https://caddyserver.com/docs/automatic-https`
-- Netlify: `https://docs.netlify.com/routing/headers/`
+- Netlify: `https://docs.netlify.com/manage/routing/headers/`
 - Cloudflare Pages: `https://developers.cloudflare.com/pages/configuration/headers/`
 - Vercel: `https://vercel.com/docs/project-configuration/vercel-json`
 - Next.js: `https://nextjs.org/docs/app/guides/content-security-policy`

@@ -2,6 +2,27 @@
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Les versions suivent le versionnage sémantique.
 
+## [1.1.5] - 2026-11-29
+
+Première veille des sources traitée. Le robot signalait 42 pages officielles dont le texte avait changé depuis le 14 ou le 15 novembre ; chacune a été relue le 29 novembre 2026 et comparée aux faits que le skill en tire. Aucun fait réglementaire n'était devenu faux. Ce qui n'a pas été relu est écrit dans `OPEN-QUESTIONS.md`, section 5.
+
+### Corrigé
+
+- `references/cms/shopify.md` : l'API de consentement de Shopify se charge en version `1.0` (`consent-tracking-api`) ; la fiche et son exemple donnaient `0.2`, que la documentation ne mentionne plus.
+- `references/cms/shopify.md` : la phrase sur ce que couvre le bandeau cookies de Shopify lui attribuait aussi « les applications intégrées à l'API de confidentialité » ; la page d'aide citée ne le dit pas, ces mots sont retirés.
+- Documentation de Netlify sur les en-têtes : la page a changé d'adresse (`/manage/routing/headers/`), corrigée dans le registre et dans `references/security/headers-configs.md`.
+
+### Ajouté
+
+- `references/cms/wordpress.md` : filtre `wp_consent_api_waitfor_consent_hook` de WP Consent API. Quand le type de consentement est fixé en JavaScript, toutes les catégories répondent « accordé » tant qu'il n'est pas défini, sauf si l'extension de consentement active ce filtre : un traceur qui lit le consentement trop tôt partirait avant le choix du visiteur.
+- `references/regulatory-status.md` : la page de la Commission sur les icônes de marquage des contenus IA (mise à jour le 25 novembre 2026) précise que l'icône n'établit pas à elle seule la conformité et qu'elle doit rester visible quand le contenu est repartagé ou téléchargé.
+- `OPEN-QUESTIONS.md` : point 42 (phrases techniques que la page inscrite au registre ne porte pas) et section 5 (limites de cette veille).
+
+### Modifié
+
+- `references/sources.json` : date de consultation du 29 novembre 2026 pour les 42 sources relues ; versions mises à jour pour le modèle `checkout/payment.php` de WooCommerce (`@version 11.4.0`), la page des icônes IA, le dépôt `ai-act-skill` (commit `01e716f0`) et l'API de consentement de Shopify.
+- `references/sources-fingerprints.json` : empreintes du 29 novembre 2026. Cinq pages d'aide de Shopify, dont le texte diffère d'une lecture à l'autre, sont maintenant « non comparables » et ne sont plus suivies par le robot.
+
 ## [1.1.4] - 2026-11-21
 
 ### Modifié

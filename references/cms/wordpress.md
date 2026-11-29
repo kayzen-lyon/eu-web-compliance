@@ -107,6 +107,7 @@ The plugin "WP Consent API" (wordpress.org plugin directory; repository `WordPre
 |---------|--------------------------------------|
 | Categories | `functional`, `preferences`, `statistics`, `statistics-anonymous`, `marketing`; the list can be filtered with `wp_consent_categories` |
 | Consent type | Set by the consent management plugin through the `wp_get_consent_type` filter (PHP) or `window.wp_consent_type` (JavaScript, followed by a `wp_consent_type_defined` event on `document`); documented values `optin` and `optout` |
+| Consent type set in JavaScript | The consent management plugin also enables the `wp_consent_api_waitfor_consent_hook` filter; tracking plugins then wait for the `wp_consent_type_defined` event (they test `window.waitfor_consent_hook`) before they read consent |
 | Reading, PHP and JavaScript | `wp_has_consent( 'marketing' )` returns whether the category may be used |
 | Writing, JavaScript | `wp_set_consent( 'marketing', 'allow' )`; the visitor's choice is described as not set, allow or deny |
 | Reacting to a change | `wp_listen_for_consent_change` event on `document`; `event.detail` maps each changed category to its new value |
@@ -114,7 +115,7 @@ The plugin "WP Consent API" (wordpress.org plugin directory; repository `WordPre
 | Declaring a plugin as compliant | `add_filter( "wp_consent_api_registered_{$plugin}", '__return_true' )` with `$plugin = plugin_basename( __FILE__ )` |
 | Declaring cookies | `wp_add_cookie_info()` on `plugins_loaded`, with in order the cookie name, the service, the category, the expiry and the purpose text; read back with `wp_get_cookie_info()` |
 
-Behaviour to know before relying on it: with type `optin`, a category is granted only if the visitor chose "allow"; with `optout`, it is granted when the visitor allowed it or made no choice; when no consent management plugin sets a type, every category is reported as granted.
+Behaviour to know before relying on it: with type `optin`, a category is granted only if the visitor chose "allow"; with `optout`, it is granted when the visitor allowed it or made no choice; when no consent management plugin sets a type, every category is reported as granted. The same holds for a type set in JavaScript as long as it is not defined yet, unless the consent management plugin enabled `wp_consent_api_waitfor_consent_hook`: without that filter, a tracking plugin that reads consent early gets "granted".
 
 - [ ] Without a positive action, treat the visitor as having refused, and run nothing that needs consent [CNIL guidelines § 27; CNIL recommendation § 2]
 - [ ] Ask consent separately for each distinct purpose; a global "Accept all" is allowed only if every purpose was presented first and a per-purpose choice remains available [CNIL recommendation § 2.3; CNIL guidelines § 19]
