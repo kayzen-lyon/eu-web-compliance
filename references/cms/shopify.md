@@ -83,7 +83,7 @@ Rules: [../privacy/trackers.md](../privacy/trackers.md) and [../privacy/consent.
 
 ### 3.1 Admin settings
 
-In the admin, Settings > Customer privacy holds the cookie banner, the privacy policy automation and the data sharing opt-out page. The cookie banner is shown in the regions selected there, on the storefront, cart, checkout and customer account pages, and passes the visitor's choice to the Customer Privacy API. Visitors reopen their choices through a "Cookie preferences" link. Shopify's help states that this banner governs Shopify's own tools, including its cookies and Shopify pixels, and apps integrated with the Customer Privacy API; for third-party cookies or pixels installed by hand or through other apps, it says a third-party banner or custom logic may be needed.
+In the admin, Settings > Customer privacy holds the cookie banner, the privacy policy automation and the data sharing opt-out page. The cookie banner is shown in the regions selected there, on the storefront, cart, checkout and customer account pages, and passes the visitor's choice to the Customer Privacy API. Visitors reopen their choices through a "Cookie preferences" link. Shopify's help states that this banner governs Shopify's own tools, including its cookies and Shopify pixels; for third-party cookies or pixels installed by hand or through other apps, it says a third-party banner or custom logic may be needed.
 
 So the built-in banner does not hold back a script pasted in the theme. That script must check consent itself (3.3), or move into a pixel (section 4).
 
@@ -99,7 +99,7 @@ Region settings matter for the last rule: where the banner is not configured for
 
 | Need | Customer Privacy API (`window.Shopify.customerPrivacy`) |
 |------|------|
-| Load it | `window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.2' }], callback)`; the callback receives an error value |
+| Load it | `window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '1.0' }], callback)`; the callback receives an error value |
 | Record a choice (custom banner) | `setTrackingConsent({ analytics, marketing, preferences }, callback)`, each key `true` or `false`; `sale_of_data` is a separate key for opt-out regimes outside the scope of this skill |
 | What the visitor actually chose | `currentVisitorConsent()` returns `'yes'`, `'no'` or `''` (no choice yet) for `marketing`, `analytics`, `preferences`, `sale_of_data`. It ignores region and merchant settings |
 | What Shopify considers allowed | `analyticsProcessingAllowed()`, `marketingAllowed()`, `preferencesProcessingAllowed()`, `saleOfDataAllowed()`. They combine merchant settings, the visitor's location and the consent given |
@@ -147,7 +147,7 @@ Illustration: a loader in `assets/consent-gate.js`, included from `layout/theme.
   }
 
   if (!window.Shopify || !window.Shopify.loadFeatures) { return; } // no API: nothing loads
-  window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.2' }], function (error) {
+  window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '1.0' }], function (error) {
     if (error) { return; } // API unavailable: treated as a refusal
     check();
     document.addEventListener('visitorConsentCollected', check);

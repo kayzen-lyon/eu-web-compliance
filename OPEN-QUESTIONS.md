@@ -1,6 +1,6 @@
 # Points ouverts
 
-Dernière mise à jour : 14 novembre 2026.
+Dernière mise à jour : 29 novembre 2026.
 
 Ce fichier liste ce qui n'a pas pu être confirmé sur une source officielle, et les décisions en attente. Rien de ce qui figure ici n'entre dans `references/regulatory-status.md` tant que le point n'est pas levé.
 
@@ -54,6 +54,7 @@ Ce fichier liste ce qui n'a pas pu être confirmé sur une source officielle, et
 | 39 | Sanction des clauses abusives (article L. 241-1), garanties légales de conformité (articles L. 217-3 et suivants, L. 224-25-12 et suivants), garantie des vices cachés | Non lus | Le modèle de CGV ne les détaille pas |
 | 40 | Libellé de la fonction de résiliation en ligne (article D. 215-1) | Lu seulement dans une source secondaire | Non repris |
 | 41 | Amende de l'article 1-2 de la LCEN pour une personne morale | Montant annoncé par le skill repris, non vérifié | Non repris |
+| 42 | Phrases techniques que la page inscrite au registre ne porte pas (relevé du 29/11/2026) : `middleware.ts` et l'emplacement du fichier `proxy.ts` de Next.js ; `public/` ou `static/` pour le fichier `_headers` de Netlify ; en-têtes d'un projet Next.js hébergé sur Vercel ; « Edit default theme content » et « Checkout & system » de Shopify ; « les applications à extension de thème ne modifient pas le code du thème » ; bac à sable « strict » des pixels d'application Shopify | Les phrases sur le fichier `proxy.ts` de Next.js et les trois phrases sur Shopify ont été lues le 29/11/2026 sur une autre page du même éditeur, qui n'est pas inscrite au registre pour ce fait ; les deux phrases sur Netlify et sur Vercel n'ont été lues nulle part | Phrases conservées, aucune n'est contredite ; inscrire les pages manquantes au registre avant de s'appuyer dessus |
 
 Point 24 levé partiellement le 14/11/2026 : l'article L. 221-28 a été lu sur Légifrance (état réglementaire, section 5.2), à travers un outil qui restitue des citations exactes courtes.
 
@@ -80,3 +81,15 @@ Ces points ne sont pas des erreurs du skill : ce sont des incohérences entre so
 - Les pages de Légifrance ont été lues à travers un outil qui restitue des extraits : les citations courtes sont exactes, mais les articles longs n'ont pas été relus mot à mot.
 - Seuls le droit de l'UE et le droit français ont été vérifiés. Les 26 autres États membres restent à faire.
 - La vérification a été faite par des agents IA. Aucun juriste ne l'a relue.
+
+## 5. Limites de la veille du 29 novembre 2026
+
+La veille a signalé 42 pages dont le texte avait changé depuis le 14 ou le 15 novembre. Chacune a été relue et comparée aux faits que le skill en tire.
+
+- Seule une empreinte de l'ancien texte était conservée : ce qui a changé sur une page n'a pu être établi que lorsque la page ou son historique le montrait (date de mise à jour, commit, numéro de version).
+- Guides de l'ANSSI : seules les pages de présentation ont été relues (version et date inchangées, aucun guide remplacé). Les PDF n'ont pas été rouverts : les numéros de recommandation, les références PA et PG et la mention « v2.0 » du guide sur l'authentification multifacteur n'ont pas été relus.
+- AI Act, article 5(1)(bb) : le skill le résume par les contenus pédopornographiques ; la page renvoie à la directive 2011/93/UE, qui n'a pas été ouverte.
+- La présence d'EN 301 549 V4.1.1 au Journal officiel (point 1) n'a pas été recherchée de nouveau.
+- Pages d'aide de Shopify (help.shopify.com) : lues dans un navigateur, car elles refusent les lectures automatiques. Cinq d'entre elles rendent un texte différent à chaque lecture et sortent de la veille automatique (état « non comparable ») ; elles restent sous la règle manuelle des 90 jours.
+- 15 à 17 sources, dont les pages de Légifrance, refusent toujours le robot : elles n'ont pas été relues ce jour-là et restent sous la règle des 90 jours (dernière lecture : 14 novembre 2026). La ligne « Last verified » de l'état réglementaire n'a donc pas été avancée.
+- Aucun chemin de menu de WordPress, PrestaShop ou Shopify n'a été essayé sur un site réel.

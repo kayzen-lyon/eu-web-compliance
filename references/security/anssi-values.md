@@ -131,7 +131,7 @@ A website rarely chooses these values itself: they matter for TLS certificates, 
 - [ ] No expiry by default on non-privileged accounts; expiry on privileged accounts; immediate change on suspected compromise [ANSSI MFA R24, R25, R26]
 - [ ] Strength checked automatically at creation and renewal [ANSSI MFA R27]
 
-The guide gives **no numeric parameters** for Argon2, scrypt or PBKDF2. When the platform's library has no safe default, this skill takes the minimum configurations of the OWASP Password Storage Cheat Sheet (read on 2026-11-14), marked `[best practice]`:
+The guide gives **no numeric parameters** for Argon2, scrypt or PBKDF2. When the platform's library has no safe default, this skill takes the minimum configurations of the OWASP Password Storage Cheat Sheet (read on 2026-11-29), marked `[best practice]`:
 
 | Function | Parameters (OWASP minimum) |
 |----------|---------------------------|

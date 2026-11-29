@@ -95,7 +95,7 @@ How to read it:
 - The final Code of Practice was published on 10 June 2026. Adherence is voluntary and is not conclusive evidence of compliance. [src: ai-content-code-of-practice]
 - For providers, the Code calls for at least two layers of machine-readable marking: digitally signed metadata and an imperceptible watermark. Fingerprinting or logging is optional and not sufficient alone. A detection solution is made available free of charge. The Code names no specific technical standard. [src: ai-content-code-of-practice]
 - For deployers, the Code calls for the EU icon or an equivalent icon or label containing the acronym "AI", visible from first exposure and detectable by assistive technologies. [src: ai-content-code-of-practice]
-- The EU icons exist in three variants (basic, fully AI-generated, partially AI-modified). Their use is optional and free; alternative text or ARIA labelling is recommended. [src: eu-ai-icons]
+- The EU icons exist in three variants (basic, fully AI-generated, partially AI-modified). Their use is optional and free; alternative text or ARIA labelling is recommended. The Commission's page states that using the icons does not establish legal compliance by itself, and that the icon must be visible when the content is reshared or downloaded. [src: eu-ai-icons]
 
 ## 3. Data protection and trackers
 

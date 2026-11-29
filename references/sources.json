@@ -39,7 +39,7 @@
       "url": "https://www.w3.org/copyright/document-license-2023/",
       "kind": "licence",
       "version": "In effect since 1 January 2023",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "W3C Document License (2023)",
       "proof": "P"
     },
@@ -155,7 +155,7 @@
       "read_at": "http://publications.europa.eu/resource/celex/32021D1339",
       "kind": "eu-law",
       "version": "OJ L 289, 12.8.2021, p. 53",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "EU legal text; reuse with acknowledgement of the source",
       "proof": "P"
     },
@@ -167,7 +167,7 @@
       "read_at": "http://publications.europa.eu/resource/celex/32019L0882",
       "kind": "eu-law",
       "version": "OJ L 151, 7.6.2019, p. 70 (no later consolidated version exists)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "EU legal text; reuse with acknowledgement of the source",
       "proof": "P",
       "tag": "EAA"
@@ -224,7 +224,7 @@
       "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
       "kind": "eu-law",
       "version": "Consolidated on 27 July 2026 (CELEX 02024R1689-20260727). Read: Articles 3 (incl. points 39, 40, 60), 4, 5 (incl. 1a, 1b), 50, 99, 111, 113 and Annex III (headings and points)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "EU legal text; reuse with acknowledgement of the source",
       "proof": "P",
       "tag": "AI Act"
@@ -236,7 +236,7 @@
       "url": "https://op.europa.eu/en/publication-detail/-/publication/b459c07f-86fb-11f1-bf5e-01aa75ed71a1/language-en",
       "kind": "eu-law",
       "version": "OJ L, 2026/1744, 24.7.2026",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "EU legal text; reuse with acknowledgement of the source",
       "proof": "P"
     },
@@ -271,8 +271,8 @@
       "publisher": "European Commission",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content",
       "kind": "soft-law",
-      "version": "Page updated 13 October 2026",
-      "consulted": "2026-11-14",
+      "version": "Page updated 25 November 2026",
+      "consulted": "2026-11-29",
       "licence": "Free use without attribution, as stated on the page",
       "proof": "P",
       "tag": "EU AI icons"
@@ -347,7 +347,7 @@
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ",
       "kind": "guidance",
       "version": "Dated 29 April 2026",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "CNIL content; reuse terms not reviewed",
       "proof": "P",
       "tag": "CNIL FAQ"
@@ -359,7 +359,7 @@
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience",
       "kind": "guidance",
       "version": "Page dated 4 July 2025",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "CNIL content; reuse terms not reviewed",
       "proof": "P",
       "tag": "CNIL audience measurement"
@@ -371,7 +371,7 @@
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/google-analytics-et-transferts-de-donnees-comment-mettre-son-outil-de-mesure-daudience-en-conformite",
       "kind": "guidance",
       "version": "Page dated 15 November 2023",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "CNIL content; reuse terms not reviewed",
       "proof": "P",
       "tag": "CNIL transfers"
@@ -576,7 +576,7 @@
       "url": "https://messervices.cyber.gouv.fr/guides/securiser-un-site-web",
       "kind": "guidance",
       "version": "v2.0, 28 April 2021; recommendations R1 to R63",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Licence Ouverte 2.0",
       "proof": "P",
       "tag": "ANSSI WEB"
@@ -588,7 +588,7 @@
       "url": "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-relatives-tls",
       "kind": "guidance",
       "version": "v1.2, 26 March 2020",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Licence Ouverte 1.0 (Etalab v1), as printed in the guide",
       "proof": "P",
       "tag": "ANSSI TLS"
@@ -600,7 +600,7 @@
       "url": "https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe",
       "kind": "guidance",
       "version": "v2.0, 8 October 2021",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Licence Ouverte 2.0",
       "proof": "P",
       "tag": "ANSSI MFA"
@@ -612,7 +612,7 @@
       "url": "https://messervices.cyber.gouv.fr/guides/mecanismes-cryptographiques",
       "kind": "guidance",
       "version": "v3.00, 20 March 2026",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Licence Ouverte 2.0",
       "proof": "P",
       "tag": "ANSSI CRYPTO"
@@ -728,7 +728,7 @@
       "url": "https://agentskills.io/specification",
       "kind": "standard",
       "version": "Page as served on the consultation date (no version number)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Reuse terms not reviewed",
       "proof": "P"
     },
@@ -739,7 +739,7 @@
       "url": "https://github.com/Isalafont/claude-skill-rgaa-dev",
       "kind": "upstream-skill",
       "version": "1.2.2 (2026-06-17)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Licence Ouverte 2.0",
       "proof": "P"
     },
@@ -750,7 +750,7 @@
       "url": "https://github.com/etalab-ia/skills",
       "kind": "upstream-skill",
       "version": "Commit 0eae0803 (2026-11-09)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "MIT",
       "proof": "P"
     },
@@ -760,8 +760,8 @@
       "publisher": "Davide Morelli",
       "url": "https://github.com/morellid/ai-act-skill",
       "kind": "upstream-skill",
-      "version": "Default branch on the consultation date",
-      "consulted": "2026-11-14",
+      "version": "Commit 01e716f0 (2026-10-18)",
+      "consulted": "2026-11-29",
       "licence": "MIT",
       "proof": "P"
     },
@@ -772,7 +772,7 @@
       "url": "https://github.com/github/awesome-copilot",
       "kind": "upstream-skill",
       "version": "Commit 8ecd5b17 (2026-11-13)",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "MIT",
       "proof": "P"
     },
@@ -878,8 +878,8 @@
       "publisher": "OWASP Foundation",
       "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
       "kind": "guidance",
-      "version": "Online, read 2026-11-14",
-      "consulted": "2026-11-14",
+      "version": "Online, read 2026-11-29",
+      "consulted": "2026-11-29",
       "licence": "CC BY-SA 4.0: cite parameter values only, no text copied",
       "proof": "P"
     },
@@ -890,7 +890,7 @@
       "url": "https://nextjs.org/docs/app/guides/content-security-policy",
       "kind": "tool",
       "version": "Page lastUpdated 2026-03-20",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Documentation, cited by link",
       "proof": "P"
     },
@@ -909,10 +909,10 @@
       "id": "netlify-headers",
       "title": "Custom headers",
       "publisher": "Netlify",
-      "url": "https://docs.netlify.com/routing/headers/",
+      "url": "https://docs.netlify.com/manage/routing/headers/",
       "kind": "tool",
       "version": "Online",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Cited by link",
       "proof": "P"
     },
@@ -923,7 +923,7 @@
       "url": "https://developers.cloudflare.com/pages/configuration/headers/",
       "kind": "tool",
       "version": "Online",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Cited by link",
       "proof": "P"
     },
@@ -934,7 +934,7 @@
       "url": "https://vercel.com/docs/project-configuration/vercel-json",
       "kind": "tool",
       "version": "Online",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Cited by link",
       "proof": "P"
     },
@@ -956,7 +956,7 @@
       "url": "https://httpd.apache.org/docs/2.4/",
       "kind": "tool",
       "version": "2.4",
-      "consulted": "2026-11-14",
+      "consulted": "2026-11-29",
       "licence": "Cited by link",
       "proof": "P"
     },
@@ -1049,7 +1049,7 @@
       "url": "https://developer.wordpress.org/reference/functions/wp_enqueue_script/",
       "kind": "tool",
       "version": "pages as published on the consultation date",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1104,7 +1104,7 @@
       "url": "https://wordpress.org/plugins/wp-consent-api/",
       "kind": "tool",
       "version": "plugin version 2.1.0",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "GPL-2.0 (stated in the repository and readme.txt; not stated on the plugin directory page)",
       "proof": "P"
     },
@@ -1115,7 +1115,7 @@
       "url": "https://make.wordpress.org/themes/handbook/review/accessibility/required/",
       "kind": "tool",
       "version": "page last updated 12 May 2026",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1136,8 +1136,8 @@
       "publisher": "WooCommerce (Automattic), github.com/woocommerce/woocommerce",
       "url": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/wc-template-functions.php",
       "kind": "tool",
-      "version": "trunk branch on the consultation date; template checkout/payment.php @version 10.9.0",
-      "consulted": "2026-11-15",
+      "version": "trunk branch on the consultation date; template checkout/payment.php @version 11.4.0",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1225,7 +1225,7 @@
       "url": "https://github.com/PrestaShop/psgdpr",
       "kind": "tool",
       "version": "branch dev, module version 2.0.3",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "Academic Free License 3.0",
       "proof": "P"
     },
@@ -1258,7 +1258,7 @@
       "url": "https://github.com/PrestaShop/classic-theme/blob/develop/templates/checkout/_partials/steps/payment.tpl",
       "kind": "tool",
       "version": "branch develop",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1269,7 +1269,7 @@
       "url": "https://github.com/PrestaShop/hummingbird",
       "kind": "tool",
       "version": "branch 2.x (README: 2.x for PrestaShop ~9.2.0)",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "Academic Free License 3.0",
       "proof": "P"
     },
@@ -1280,7 +1280,7 @@
       "url": "https://docs.prestashop-project.org/v.8-documentation/user-guide/configuring-shop/shop-parameters/order-settings/orders-preferences",
       "kind": "tool",
       "version": "PrestaShop 8 documentation",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1291,7 +1291,7 @@
       "url": "https://github.com/PrestaShop/PrestaShop/pull/43192",
       "kind": "tool",
       "version": "open, not merged, milestone 9.3.0 on the consultation date",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1301,8 +1301,8 @@
       "publisher": "Shopify",
       "url": "https://shopify.dev/docs/api/customer-privacy",
       "kind": "tool",
-      "version": "consent-tracking-api 0.2 (online documentation, no page version stated)",
-      "consulted": "2026-11-15",
+      "version": "consent-tracking-api 1.0 (online documentation, no page version stated)",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1324,7 +1324,7 @@
       "url": "https://shopify.dev/docs/apps/build/online-store/theme-app-extensions/configuration",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1346,7 +1346,7 @@
       "url": "https://help.shopify.com/en/manual/promoting-marketing/pixels/overview",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1357,7 +1357,7 @@
       "url": "https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1379,7 +1379,7 @@
       "url": "https://help.shopify.com/en/manual/privacy-and-security/privacy/processing-customer-data-requests",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1401,7 +1401,7 @@
       "url": "https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1412,7 +1412,7 @@
       "url": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-germany/german-merchant-checkout-page",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1434,7 +1434,7 @@
       "url": "https://help.shopify.com/en/manual/checkout-settings/checkout-language",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
@@ -1456,7 +1456,7 @@
       "url": "https://help.shopify.com/en/manual/domains/managing-domains/secure-connections",
       "kind": "tool",
       "version": "online documentation, no version stated",
-      "consulted": "2026-11-15",
+      "consulted": "2026-11-29",
       "licence": "not stated on the page",
       "proof": "P"
     },
