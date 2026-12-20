@@ -1,4 +1,14 @@
-# eu-web-compliance
+<h1 align="center">eu-web-compliance</h1>
+
+<p align="center">
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="https://img.shields.io/badge/Site-eu--web--compliance.kayzen--lyon.com-B7481F" alt="Site : eu-web-compliance.kayzen-lyon.com"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-1F3B61" alt="Licence : MIT"></a>
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="https://img.shields.io/badge/Plateformes-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Copilot%20%C2%B7%20Cursor-0BBE6D" alt="Plateformes : Claude Code · Codex · Copilot · Cursor"></a>
+</p>
+
+<p align="center">
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="docs/captures/apercu-site.png" alt="Screenshot of the eu-web-compliance website" width="860"></a>
+</p>
 
 [Version française](README.fr.md)
 
@@ -221,3 +231,13 @@ Tarek BELHADJ, [Kayzen](https://www.kayzen-lyon.com), by the author of [Nexus](h
 ## Licence
 
 Original code and text under the [MIT licence](LICENSE). Content reused from other projects keeps its original licence, detailed in [NOTICE.md](NOTICE.md).
+
+---
+
+<!-- kayzen-ecosysteme -->
+## The KAYZEN ecosystem
+
+This project is one of the tools published by [KAYZEN](https://www.kayzen-lyon.com), a web agency and product studio in Lyon, France (Tarek Belhadj).
+Other free tools: [Kleaner](https://kleaner.kayzen-lyon.com) (PC cleaner) · [KAYZEN Flux](https://flux.kayzen-lyon.com) (video and music downloader) · [DocuSûr](https://docusur.kayzen-lyon.com) (local PDF tools) · [Kreate](https://kreate.kayzen-lyon.com) (DESIGN.md generator) · [Konsent](https://konsent.kayzen-lyon.com) (GDPR audit) · [Sillage](https://sillage.kayzen-lyon.com) (cookieless analytics) · [Nexus](https://nexus.kayzen-lyon.com) (SEO and AI search).
+
+Need a website, an app or a custom tool? [Get in touch](https://www.kayzen-lyon.com/contact) · contact@kayzen-lyon.fr

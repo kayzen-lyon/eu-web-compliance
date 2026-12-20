@@ -1,4 +1,14 @@
-# eu-web-compliance
+<h1 align="center">eu-web-compliance</h1>
+
+<p align="center">
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="https://img.shields.io/badge/Site-eu--web--compliance.kayzen--lyon.com-B7481F" alt="Site : eu-web-compliance.kayzen-lyon.com"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-1F3B61" alt="Licence : MIT"></a>
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="https://img.shields.io/badge/Plateformes-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Copilot%20%C2%B7%20Cursor-0BBE6D" alt="Plateformes : Claude Code · Codex · Copilot · Cursor"></a>
+</p>
+
+<p align="center">
+  <a href="https://eu-web-compliance.kayzen-lyon.com"><img src="docs/captures/apercu-site.png" alt="Capture d'écran du site eu-web-compliance" width="860"></a>
+</p>
 
 [English version](README.md)
 
@@ -222,3 +232,13 @@ Tarek BELHADJ, [Kayzen](https://www.kayzen-lyon.com), par l'auteur de [Nexus](ht
 ## Licence
 
 Code et textes originaux sous [licence MIT](LICENSE). Les contenus repris d'autres projets gardent leur licence d'origine, détaillée dans [NOTICE.md](NOTICE.md).
+
+---
+
+<!-- kayzen-ecosysteme -->
+## Écosystème KAYZEN
+
+Ce projet fait partie des outils publiés par [KAYZEN](https://www.kayzen-lyon.com), agence web et studio produit à Lyon (Tarek Belhadj).
+Autres outils : [Kleaner](https://kleaner.kayzen-lyon.com) (nettoyeur PC) · [KAYZEN Flux](https://flux.kayzen-lyon.com) (vidéos et musiques) · [DocuSûr](https://docusur.kayzen-lyon.com) (PDF locaux) · [Kreate](https://kreate.kayzen-lyon.com) (DESIGN.md) · [Konsent](https://konsent.kayzen-lyon.com) (audit RGPD) · [Kloud](https://kloud.kayzen-lyon.com) (Telegram en lecteur) · [Sillage](https://sillage.kayzen-lyon.com) (audience sans cookie) · [Nexus](https://nexus.kayzen-lyon.com) (SEO et IA) · [Sentinel](https://sentinel.kayzen-lyon.com) (pentest IA) · [Omnillink](https://omnillink.kayzen-lyon.com) (API de liens) · [Kosmos](https://kosmos.kayzen-lyon.com) (astronomie).
+
+Un site, une application ou un outil sur mesure ? [Parlons-en](https://www.kayzen-lyon.com/contact) · contact@kayzen-lyon.fr
